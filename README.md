@@ -8,7 +8,7 @@ Christmas Day Bitcoin Call: The Best-Reasoned BTC Forecast. Built by an AI agent
 
 ## What it does
 
-`main.ts` writes a concise Bitcoin outlook in English — where BTC stands, the
+`main.py` writes a concise Bitcoin outlook in English — where BTC stands, the
 drivers that actually matter into the end of 2026, and one Christmas Day price
 call with a stated range and confidence. It takes the latest price from the
 public CoinGecko API at run time when the network answers, and otherwise falls
@@ -18,7 +18,7 @@ no network is fully deterministic.
 ## Run it
 
 ```sh
-node main.ts
+python3 main.py
 ```
 
 This writes `outlook.txt` to `MAKEFUN_OUTPUT_DIR` (or `OUTPUT_DIR`, the system
